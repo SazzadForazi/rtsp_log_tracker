@@ -1,0 +1,1 @@
+2026-01-28 10:46:57 | topic=/job/results | event_ms=1769575614897 | recv_ms=1769575617985 | latency_ms=3088 | latency_sec=3.088 | payload="{\"monitor_id\": 243, \"job_id\": 352, \"frame_id\": 2, \"frame_timestamp\": \"2026-01-28T04:46:54+00:00\", \"frame_url\": \"243/352/full_frame_rectangle/2_630acada-1bc2-48f5-87f2-0d603ae996fc_176957

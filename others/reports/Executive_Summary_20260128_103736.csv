@@ -1,0 +1,5 @@
+Analytic_Module,Total_Events,Average_Latency,Max_Peak_Latency,Min_Latency
+ANPR,43,1.392,5.015,0.333
+MMC,76,502.866,710.871,301.813
+Search,1286,511.689,748.299,286.998
+TalkTag,61,17.725,29.835,5.678
